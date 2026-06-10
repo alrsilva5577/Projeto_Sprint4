@@ -7,6 +7,7 @@ Este projeto consiste no desenvolvimento de um aplicativo web interativo de aná
 
 ## Sobre o Aplicativo
 O aplicativo web serve como um painel analítico (dashboard) que permite a usuários, compradores e analistas investigar rapidamente tendências do mercado automotivo de forma visual e intuitiva, sem a necessidade de manipular linhas de código.
+**URL app Render:** https://projeto-sprint4.onrender.com/
 
 ## Funcionalidades Principais
 * **Visualização de Distribuição (Histograma)**: Através de um botão dinâmico, o usuário pode gerar um histograma interativo para analisar a distribuição da quilometragem (`odometer`) dos veículos anunciados.
